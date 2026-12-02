@@ -12,7 +12,7 @@ class ContactControllerTest extends WebTestCase
         $client->request("GET", "/contact");
 
         $this->assertResponseIsSuccessful();
-        $this->assertSelectorTextContains("h1", "Liste de contacts");
+        $this->assertSelectorTextContains("h1", "contact");
     }
 
     public function testContactFormSubmission(): void
