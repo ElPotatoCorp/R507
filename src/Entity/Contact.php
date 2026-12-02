@@ -27,7 +27,7 @@ class Contact
     private ?\DateTimeImmutable $createdAt = null;
 
     #[ORM\Column(length: 20)]
-    private ?string $status = "active";
+    private ?string $status = null;
 
     public function getId(): ?int
     {
